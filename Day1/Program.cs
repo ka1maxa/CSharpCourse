@@ -153,7 +153,7 @@ double secondNum = double.Parse(Console.ReadLine()!);
 
 double res;
 
-switch (Operator) 
+switch (Operator)
 {
     case "+":
         res = firstNum + secondNum;
@@ -171,11 +171,11 @@ switch (Operator)
         break;
 
     case "/":
-        if(secondNum == 0) 
+        if (secondNum == 0)
         {
             Console.WriteLine("ERROR");
         }
-        else 
+        else
         {
             res = firstNum / secondNum;
             Console.WriteLine($"result : {res}");
