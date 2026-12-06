@@ -148,7 +148,7 @@ Console.WriteLine(res);*/
 
 /* 8 */
 
-int Fib(int n) 
+/*int Fib(int n) 
 {
     if(n <= 1)
     {
@@ -159,4 +159,57 @@ int Fib(int n)
 for(int i = 0; i < 10; i++)
 {
     Console.WriteLine(Fib(i));
+}*/
+
+/* 9 */
+
+/*Console.WriteLine("sheiyvane pirveli ricxvi: ");
+int a = int.Parse(Console.ReadLine()!);
+
+Console.WriteLine("sheiyvane meore ircxvi");
+int b = int.Parse(Console.ReadLine()!);
+
+try 
+{
+    int result = a / b;
+    Console.WriteLine($"result : {result}");
+}
+catch(FormatException ex)
+{
+    ex = new FormatException("es ar aris ricxvi");
+    Console.WriteLine(ex.Message);
+}
+catch (DivideByZeroException ex)
+{
+    ex = new DivideByZeroException("0ze gayofa ar sheileba");
+    Console.WriteLine(ex.Message);
+}
+*/
+
+/* 10 */
+
+int ParseAge(string txt) 
+{
+    int age = int.Parse(txt);
+    if(age < 0 || age > 150) 
+    {
+        throw new ArgumentException("asaki 0dan 150mde unda iys");    
+    }
+    return age;
+}
+Console.WriteLine("sheiyvane sheni asaki : ");
+string? input = Console.ReadLine();
+
+try
+{
+    int age = ParseAge(input);
+    Console.WriteLine($"age : {age}");
+}
+catch (ArgumentException ex)
+{
+    Console.WriteLine(ex.Message);
+}
+catch (FormatException)
+{
+    Console.WriteLine("araa ricxvi");
 }
