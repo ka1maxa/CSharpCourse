@@ -146,3 +146,17 @@ Console.WriteLine($"min : {min}, max : {max}");*/
 int res = Factorial(5);
 Console.WriteLine(res);*/
 
+/* 8 */
+
+int Fib(int n) 
+{
+    if(n <= 1)
+    {
+        return n;
+    }
+    return Fib(n - 1) + Fib(n - 2);
+}
+for(int i = 0; i < 10; i++)
+{
+    Console.WriteLine(Fib(i));
+}
