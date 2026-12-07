@@ -188,12 +188,12 @@ catch (DivideByZeroException ex)
 
 /* 10 */
 
-int ParseAge(string txt) 
+/*int ParseAge(string txt)
 {
     int age = int.Parse(txt);
-    if(age < 0 || age > 150) 
+    if (age < 0 || age > 150)
     {
-        throw new ArgumentException("asaki 0dan 150mde unda iys");    
+        throw new ArgumentException("asaki 0dan 150mde unda iys");
     }
     return age;
 }
@@ -213,3 +213,6 @@ catch (FormatException)
 {
     Console.WriteLine("araa ricxvi");
 }
+*/
+
+
