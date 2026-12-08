@@ -5,5 +5,6 @@
   <Project Path="day 2/day 2.csproj" Id="f58b37d0-f545-4272-b1dd-7a8f7729b94f" />
   <Project Path="Day 3/Day 3.csproj" Id="db37ebf9-5e36-4c69-b339-29fcc1723761" />
   <Project Path="Day 4/Day 4.csproj" Id="5f8aed80-d2fc-4752-bf71-0f861c90ccbc" />
+  <Project Path="Day 6/Day 6 small project.csproj" Id="3134c42b-fc91-4151-b62b-3acddc41a314" />
   <Project Path="Day1/Day1.csproj" />
 </Solution>
